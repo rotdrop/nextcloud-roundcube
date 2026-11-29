@@ -6,7 +6,7 @@
 [subrepo]
 	remote = git@github.com:rotdrop/nextcloud-app-toolkit-js.git
 	branch = main
-	commit = ef32fb80e7691248d677d0be9deb04fb884e457e
-	parent = aef905318934171c30d16daa7eee25e2aa769ef3
+	commit = f421b0c295da1aa620ac352f55cf75564e341741
+	parent = 3a6dc85a26ab1cec47d81f2276f78e9de3662e87
 	method = merge
 	cmdver = 0.4.9
