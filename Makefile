@@ -4,6 +4,14 @@ SRCDIR = .
 ABSSRCDIR = $(CURDIR)
 DEV_LIB_DIR = $(ABSSRCDIR)/dev-scripts/lib
 
+# use the shared, locked PHP development tools of the build-system ...
+SHARED_VENDOR_BIN = 1
+
+# ... except PHPUnit and Phing: the unit tests run on the full PHP matrix
+# (8.3 ... 8.5) while the shared environments require PHP >= 8.4.1.
+PHPUNIT = $(ABSSRCDIR)/vendor-bin/phpunit/vendor/bin/phpunit
+PHING = $(ABSSRCDIR)/vendor-bin/phing/vendor/bin/phing
+
 # app specific overrides of the defaults from the shared makefile
 TS_PHP_SOURCE_DIRS = lib vendor-$(SCOPED_VENDOR_SUFFIX)/rotdrop/nextcloud-app-toolkit/src
 
