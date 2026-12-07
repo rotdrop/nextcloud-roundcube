@@ -106,7 +106,7 @@
     "Globally configured as {fixedSingleEmailAddressAdmin}" : "Global konfiguriert als {fixedSingleEmailAddressAdmin}",
     "Please specify an email address to use with RoundCube." : "Bitte geben Sie eine E-Mail-Adresse an, die Sie mit RoundCube verwenden möchten.",
     "Globally configured by the administrator" : "Global von der Administration konfiguriert",
-    "Single sign-on is globally forced \"on\"." : "Single-Sign-On wird global als \"eingeschaltet\" erzwungen .",
+    "Single sign-on is globally forced \"on\"." : "Single-Sign-On wird global als \"eingeschaltet\" erzwungen.",
     "Email password for RoundCube, if needed." : "Email-Passwort für Roundcube, falls erforderlich.",
     "Embedded RoundCube, Personal Settings" : "Eingebettetes RoundCube, Persönliche Einstellungen",
     "Email Login Name" : "Email Anmeldename",
