@@ -4,6 +4,7 @@ OC.L10N.register(
     "bytes" : "bæti",
     "Show password" : "Sýna lykilorð",
     "Hide password" : "Fela lykilorð",
+    "User ID" : "Notandaauðkenni",
     "Email Address" : "Tölvupóstfang",
     "Advanced Settings" : "Ítarlegar stillingar",
     "Automatic" : "Sjálfvirkt",

@@ -4,6 +4,7 @@ OC.L10N.register(
     "Installation instructions:" : "Інструкцыя па ўсталяванні:",
     "Show password" : "Паказаць пароль",
     "Hide password" : "Схаваць пароль",
+    "User ID" : "ID карыстальніка",
     "Advanced Settings" : "Пашыраныя налады",
     "Automatic" : "Аўтаматычна",
     "No" : "Не",

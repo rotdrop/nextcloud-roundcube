@@ -57,6 +57,8 @@ OC.L10N.register(
     "Email password for RoundCube, if needed." : "Contraseña de correo electrónico para RoundCube, si es necesario.",
     "Embedded RoundCube, Personal Settings" : "RoundCube integrado, Configuración personal",
     "Email Login Name" : "Nombre de inicio de sesión de correo electrónico",
+    "No" : "No",
+    "Yes" : "Sí",
     "reason unknown" : "razón desconocida",
     "Unable to query the initial value of all settings: {message}" : "No se puede consultar el valor inicial de todas las configuraciones: {message}",
     "Unable to query the initial value of {settingsKey}: {message}" : "No se puede consultar el valor inicial de {settingsKey}: {message}",
