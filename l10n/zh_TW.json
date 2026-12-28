@@ -87,7 +87,7 @@
     "Encrypt per-user data -- in particular their email passwords -- with their personal cloud password. This implies that these settings will be lost when users forget their passwords. If unchecked the email login credentials are still protected by the server secret. The latter implies that an administrator is able to decrypt the login credentials, but the configuration data survives user password-loss." : "使用個人雲端密碼加密每個使用者的資料，尤其是他們的電子郵件密碼。這代表了當使用者忘記密碼時，這些設定將會遺失。若未勾選，電子郵件登入憑證仍受伺服器密碼保護。這代表了管理員可以解密登入憑證，但設定資料在使用者密碼遺失後仍然存在。",
     "Per-user encryption of config values." : "設定值的每個使用者加密。",
     "RoundCube CardDAV Tag" : "RoundCube CardDAV 標籤",
-    "Tag of a preconfigured CardDAV account pointing to the cloud addressbook. See the documentation of the RCMCardDAV plugin." : "指向雲端通訊錄的預先設定 CardDAV 帳號的標籤。請參閱 RCMardDAV 外掛程式的文件。",
+    "Tag of a preconfigured CardDAV account pointing to the cloud addressbook. See the documentation of the RCMCardDAV plugin." : "指向雲端通訊錄的預先設定 CardDAV 帳號的標籤。請參閱 RCMCardDAV 外掛程式的文件。",
     "Below is a configuration snippet which may or may not work with the current version of the RoundCube CardDAV plugin. The configuration shown below is just a suggestion and will not automatically be registered with the RoundCube app. It is your responsibility to configure the RoundCube CardDAV plugin correctly. Please have a look at the explanations in the README.md file." : "以下是一個設定片段，可能適用也可能不適用於目前版本的 RoundCube CardDAV 外掛程式。下面顯示的設定只是建議，不會自動註冊到 RoundCube 應用程式。您有責任正確設定 RoundCube CardDAV 外掛程式。請見 README.md 檔案中的解釋。",
     "RCMCardDAV Plugin Configuration" : "RCMCardDAV 外掛程式設定",
     "ClipBoard" : "剪貼簿",
